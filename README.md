@@ -1,12 +1,12 @@
 ### hey, i'm vin
 
-indie builder & systems dev · founder @ **wennovate media**  
-manila, ph · working remote worldwide
+ai engineer & system architect · [wennovate media](https://wennovatemedia.com)  
+manila, ph · shipping remote worldwide
 
-building custom ERPs, internal business systems, CRMs, AI agents, and automations so teams stop doing manual busywork.
+building agentic ai systems, custom ERPs, scalable infrastructure, and autonomous workflows.
 
-always experimenting, wiring APIs together, and shipping stuff that actually holds up in production.
+mostly turning rough ideas into production systems teams actually rely on.
 
 ---
 
-[vinbaldove.online](https://vinbaldove.online) · [linkedin](https://linkedin.com/in/vinbaldove) · [vinbaldove@gmail.com](mailto:vinbaldove@gmail.com)
+[vinbaldove.online](https://vinbaldove.online) · [wennovatemedia.com](https://wennovatemedia.com) · [linkedin](https://linkedin.com/in/vinbaldove) · [vinbaldove@gmail.com](mailto:vinbaldove@gmail.com)
