@@ -3,7 +3,7 @@
 ai engineer & system architect · [wennovate media](https://wennovatemedia.com)  
 manila, ph · shipping remote worldwide
 
-building agentic ai systems, custom ERPs, scalable infrastructure, and autonomous workflows.
+building agentic ai systems, custom CRM/ERPs system, scalable infrastructure, and autonomous workflows.
 
 mostly turning rough ideas into production systems teams actually rely on.
 
